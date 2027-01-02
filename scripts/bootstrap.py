@@ -48,7 +48,7 @@ short or replace it with a short summary of the thesis.
 """Landing page written by :func:`configure_index` for a bootstrapped thesis."""
 
 
-def bootstrap(  # ruff: ignore[too-many-arguments, too-many-positional-arguments]
+def bootstrap(  # ruff: ignore[too-many-parameters, too-many-positional-parameters]
     profile: Annotated[
         Profile | None, typer.Option(help="Template profile to configure.")
     ] = None,
@@ -122,7 +122,7 @@ def bootstrap(  # ruff: ignore[too-many-arguments, too-many-positional-arguments
     )
 
 
-def collect_answers(  # ruff: ignore[too-many-arguments]
+def collect_answers(  # ruff: ignore[too-many-parameters]
     *,
     profile: Profile | None,
     title: str | None,
