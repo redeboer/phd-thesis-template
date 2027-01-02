@@ -6,8 +6,7 @@
     "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
   "[git-commit]": {
-    "editor.rulers": [72],
-    "rewrap.wrappingColumn": 72
+    "editor.rulers": [72]
   },
   "[json]": {
     "editor.wordWrap": "on"
@@ -72,7 +71,6 @@
   "python.terminal.activateEnvironment": false,
   "quarto.path": ".venv/bin/quarto",
   "redhat.telemetry.enabled": false,
-  "rewrap.wrappingColumn": 88,
   "ruff.enable": true,
   "ruff.importStrategy": "fromEnvironment",
   "ruff.organizeImports": true,
